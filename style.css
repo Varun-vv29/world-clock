@@ -5,6 +5,7 @@ body {
     background-size: cover;
     background-attachment: fixed;
     margin: 0px;
+    text-size-adjust: 15vw;
 }
 #clock-container {
     display: flex;
